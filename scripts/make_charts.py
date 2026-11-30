@@ -21,6 +21,7 @@ b.titles(fig, "Staffing couriers to the lunch and dinner rush cuts cost per orde
          f"Courier cost per order. Both hit the service target; the rush schedule uses "
          f"{rush.courier_hours_per_day:.0f} hours a day, not {flat.courier_hours_per_day:.0f}")
 b.credit(fig, SRC)
+b.note_after(ax, f"${rush.courier_cost_per_order:.2f}", f"${round(flat.courier_cost_per_order, 2) - round(rush.courier_cost_per_order, 2):.2f} less per order")
 b.save(fig, OUT / "01_service_vs_courier_hours.png")
 
 # Chart 2: forecast stress test

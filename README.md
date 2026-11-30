@@ -10,11 +10,17 @@ A food delivery app is launching in a new city expected to get about 630 orders 
 - **A 9% buffer protects the launch.** The cheapest schedule fails if demand comes in 10% above forecast; the buffered one stays on target from 20% below to 20% above
 - **Past about 93% on time, extra couriers buy very little,** so that money is better spent on winning customers
 
-![Staffing couriers to the lunch and dinner rush cuts cost per order by 31%](charts/01_service_vs_courier_hours.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/01_service_vs_courier_hours_dark.png">
+  <img alt="Staffing couriers to the lunch and dinner rush cuts cost per order by 31%" src="charts/01_service_vs_courier_hours.png">
+</picture>
 
 **How to read it:** both schedules hit the delivery target. The green bar staffs up for the rush; the grey bar keeps the same staff all day.
 
-![A 9% buffer keeps deliveries on time when demand beats the forecast](charts/02_forecast_stress_test.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/02_forecast_stress_test_dark.png">
+  <img alt="A 9% buffer keeps deliveries on time when demand beats the forecast" src="charts/02_forecast_stress_test.png">
+</picture>
 
 **How to read it:** moving right means more orders than forecast. The green line (with the buffer) stays above the 85% on-time floor; the grey line (no buffer) drops below it.
 
@@ -57,7 +63,10 @@ Two ways to schedule couriers are compared. A **flat** schedule keeps the same n
 
 ## Charts
 
-![Couriers should follow the lunch and dinner rush](charts/03_hourly_schedule.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/03_hourly_schedule_dark.png">
+  <img alt="Couriers should follow the lunch and dinner rush" src="charts/03_hourly_schedule.png">
+</picture>
 
 ## Results
 
